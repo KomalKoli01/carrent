@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Blue car on an open road</title>
+  <desc id="desc">A modern blue car driving through a cool-toned mountain landscape.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#dce9fb"/>
+      <stop offset="1" stop-color="#f3f7fc"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#aebdd2"/>
+      <stop offset="1" stop-color="#74849b"/>
+    </linearGradient>
+    <linearGradient id="body" x2="0.9" y2="1">
+      <stop stop-color="#7191f5"/>
+      <stop offset=".52" stop-color="#4669df"/>
+      <stop offset="1" stop-color="#2949bd"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#405776"/>
+      <stop offset="1" stop-color="#1d304a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#sky)"/>
+  <circle cx="935" cy="155" r="58" fill="#fff" opacity=".63"/>
+  <path d="M0 388 182 219l133 119 174-186 215 220 174-169 322 197v179H0Z" fill="#c6d5e9"/>
+  <path d="m0 420 208-126 167 142 190-176 202 178 158-120 275 119v140H0Z" fill="#aebfd6" opacity=".82"/>
+  <path d="M0 408c154 17 256 73 396 51 146-23 245-66 388-38 135 26 264 54 416 16v323H0Z" fill="#d9e4f1"/>
+  <path d="M0 484c213-37 331 42 507 3 207-47 428-9 693 51v222H0Z" fill="#b9c9de"/>
+  <path d="M379 430h431l390 330H0Z" fill="url(#road)"/>
+  <path d="M568 430h52L501 760h-90Z" fill="#dce5f0" opacity=".87"/>
+  <path d="M710 430h24l259 330h-75Z" fill="#e4ebf4" opacity=".72"/>
+  <path d="M599 470h14l-7 47h-16Zm-24 96h20l-7 66h-27Zm-38 132h30l-13 2H493Z" fill="#fff" opacity=".75"/>
+  <ellipse cx="626" cy="586" rx="273" ry="38" fill="#20334e" opacity=".24"/>
+  <path d="m278 525 24-61c9-22 27-39 49-47l119-43 69-84c18-21 44-33 72-33h116c30 0 56 13 76 36l79 94 63 20c27 9 46 32 50 60l8 65c2 19-11 35-29 38l-39 7H348l-53-14c-17-5-24-20-17-38Z" fill="url(#body)" stroke="#2848a8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m477 389 61-75c12-14 28-22 47-22h116c20 0 37 9 50 24l61 73Z" fill="url(#glass)" stroke="#d8e4f7" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m607 297-1 91m153-3-57-87" fill="none" stroke="#b9c9e0" stroke-width="7"/>
+  <path d="m352 477 90-4-25 27-80 3Zm464-5 94 12 21 24-83-8Z" fill="#e9f1ff"/>
+  <path d="m283 512 75 1-16 30-69-5Zm824 8 30 8 2 27-31 2Z" fill="#c9e2ff"/>
+  <path d="M302 543h727" stroke="#99b3ef" stroke-width="5" opacity=".55"/>
+  <circle cx="415" cy="566" r="57" fill="#15243b"/>
+  <circle cx="415" cy="566" r="34" fill="#c8d4e5"/>
+  <circle cx="415" cy="566" r="17" fill="#8294ad"/>
+  <circle cx="884" cy="566" r="57" fill="#15243b"/>
+  <circle cx="884" cy="566" r="34" fill="#c8d4e5"/>
+  <circle cx="884" cy="566" r="17" fill="#8294ad"/>
+  <path d="M302 535c11 5 24 7 38 8m643 7 38 1" fill="none" stroke="#fff" stroke-width="5" opacity=".68"/>
+</svg>
